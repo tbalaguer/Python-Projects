@@ -1,0 +1,39 @@
+# Excel Multi-Sheet Merge & Split
+
+A simple Python tool that splits Excel data into multiple sheets based on a column value.
+
+
+# What it does
+- Reads an Excel file with multiple rows
+- Groups data by a specific column (e.g., "Name", "Category", "Department")
+- Creates separate sheets for each unique value
+- Names each sheet after the group name
+
+
+# Requirements
+pandas 
+xlsxwriter
+
+
+# Usage
+1. Update `File_path` and other inputs with your Excel filename and location.
+2. Run the code in a programming environment such as Spider.
+3. Open the output excel file with organized sheets.
+4. Revert the process if needed.
+
+# Sample Data Format
+| Name    | Score | Grade |
+|---------|-------|-------|
+| Alice   | 95    | A     |
+| Alice   | 88    | B     |
+| Bob     | 92    | A     |
+| Bob     | 85    | B     |
+
+**Result:** Two sheets created - "Alice" and "Bob" with their respective data. 
+
+| Name    | Score | Grade |     | Name    | Score | Grade |
+|---------|-------|-------|     |---------|-------|-------|
+| Alice   | 95    | A     |     | Bob     | 92    | A     |
+| Alice   | 88    | B     |     | Bob     | 85    | B     |
+
+
